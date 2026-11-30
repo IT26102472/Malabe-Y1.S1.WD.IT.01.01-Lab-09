@@ -16,7 +16,5 @@ public class IT26102472Lab9Q2 {
         double area = circleArea(radius);
 
         System.out.println("The area of the circle with radius " + radius + " is : " + area);
-
-        input.close();
     }
 }
