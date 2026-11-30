@@ -2,12 +2,11 @@ import java.util.Scanner;
 
 public class IT26102472Lab9Q4 {
 
-    // Calculate Final Mark
+
     static double calcFinalMark(double assignment, double exam) {
         return (assignment * 0.3) + (exam * 0.7);
     }
 
-    // Find Grade
     static String findGrades(double mark) {
         if (mark >= 75)
             return "A";
@@ -19,7 +18,7 @@ public class IT26102472Lab9Q4 {
             return "F";
     }
 
-    // Print Details
+    
     static void printDetails(String name, double mark, String grade) {
         System.out.printf("%-10s %-12.2f %-5s\n", name, mark, grade);
     }
