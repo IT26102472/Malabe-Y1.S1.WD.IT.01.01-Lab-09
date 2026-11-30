@@ -53,7 +53,5 @@ public class IT26102472Lab9Q4 {
 
             printDetails(names[i], finalMark, grade);
         }
-
-        input.close();
     }
 }
